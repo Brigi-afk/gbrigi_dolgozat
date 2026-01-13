@@ -1,0 +1,150 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(kepek/background.jfif);
+
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-areas:
+    "h h"
+    "n n"
+    "as ar"
+    "f f"
+    ;
+    width: 80%;
+    margin: auto;
+    
+}
+
+header{
+    grid-area: h;
+    border: 1px solid rgb(90, 212, 182);
+    background-color: rgb(90, 212, 182);
+}
+
+header h1{
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+nav{
+    grid-area: n;
+    border: 1px solid darkgreen;
+    background-color: darkgreen;
+}
+
+nav a:link{
+    list-style-type: none;
+    text-decoration: none;
+    color: white;
+    
+}
+
+nav ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 5px;
+    margin-bottom: 5px;
+    text-align: center;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav ul li{
+    display: grid;
+    list-style-type: none;
+    margin: 5px;
+    
+}
+
+nav ul li:hover{
+    background-color: lightgreen;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+aside{
+    margin: 5px;
+    padding: 5px;
+    grid-area: as;
+    border: 2px solid white;
+    background-color: white;
+    border-radius: 15px 15px 15px 15px;
+}
+
+aside img{
+    width: 100%;
+    border: 1px solid transparent;
+    border-radius: 15px 15px 15px 15px;
+    margin-bottom: 4px;
+}
+
+aside a:link{
+    text-decoration: none;
+    list-style-type: none;
+    color: green;
+    border: 1px solid lightgray;
+    background-color: lightgray;
+    margin: 4px;
+    text-align: center;
+    border-radius: 10px 10px 10px 10px;
+    padding: 5px;
+}
+
+aside h1{
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+article{
+    grid-area: ar;
+    border: 1px solid white;
+    background-color: white;
+    border-radius: 15px 15px 15px 15px;
+    padding: 10px; 
+}
+
+article img{
+    width: 100%;
+    border: 1px solid transparent;
+    border-radius: 15px 15px 15px 15px;
+
+}
+
+article .szoveg{
+    color: rgb(119, 163, 119);
+}
+
+.szoveg{
+    border: 1px solid lightgray;
+    background-color: lightgray;
+    padding: 5PX;
+    border-radius: 10px 10px 10px 10px;
+}
+
+
+footer{
+    grid: f;
+}
+
+@media screen and (max-width: 990px){
+    main{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+    "h"
+    "n"
+    "as" 
+    "ar"
+    "f";
+    }
+}
+
